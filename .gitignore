@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data: raw Kaggle files cannot be redistributed; derived data is rebuilt by the scripts
+data/raw/*
+!data/raw/.gitkeep
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+data/processed/*.parquet
+
+# OS / editors
+.DS_Store
+.claude/settings.local.json
